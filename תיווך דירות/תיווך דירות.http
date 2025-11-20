@@ -1,0 +1,6 @@
+@תיווך_דירות_HostAddress = http://localhost:5285
+
+GET {{תיווך_דירות_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
